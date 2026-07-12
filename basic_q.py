@@ -1,69 +1,148 @@
-# question 1
-class Menuitem:
-    name = None
-    price = None
+# # question 1
+# class Menuitem:
+#     name = None
+#     price = None
     
-    def describe (self):
-        print (f"Item: {self.name} | Price: {self.price}$")
+#     def describe (self):
+#         print (f"Item: {self.name} | Price: {self.price}$")
 
 
-item1 = Menuitem()
-item1.name = "Espresso"
-item1.price = 3.5
-item1.describe()
+# item1 = Menuitem()
+# item1.name = "Espresso"
+# item1.price = 3.5
+# item1.describe()
 
-# question 2
-class Costomer:
-    name = None
-    favorite_drink = None
+# # question 2
+# class Costomer:
+#     name = None
+#     favorite_drink = None
     
-    def greet(self):
-        print (f" Hi! I am {self.name} and i would like a {self.favorite_drink}")
+#     def greet(self):
+#         print (f" Hi! I am {self.name} and i would like a {self.favorite_drink}")
 
-costomer1 = Costomer()
-costomer1.name = "Alice"
-costomer1.favorite_drink = "Latte"
-costomer1.greet()
+# costomer1 = Costomer()
+# costomer1.name = "Alice"
+# costomer1.favorite_drink = "Latte"
+# costomer1.greet()
 
-# question 3
+# # question 3
 
-class Menuitem:
-    def __init__(self, name, price):
-        self.name = name
-        self.price = price
+# class Menuitem:
+#     def __init__(self, name, price):
+#         self.name = name
+#         self.price = price
 
-    def describe (self):
-        print (f"Item: {self.name} | Price: {self.price}$")
+#     def describe (self):
+#         print (f"Item: {self.name} | Price: {self.price}$")
 
-item1 = Menuitem("Latte", 4.5)
-item2 = Menuitem("Croissant", 2.0)
-item3 = Menuitem("cold Brew", 5.0)
+# item1 = Menuitem("Latte", 4.5)
+# item2 = Menuitem("Croissant", 2.0)
+# item3 = Menuitem("cold Brew", 5.0)
 
-item1.describe()
-item2.describe()
-item3.describe()
+# item1.describe()
+# item2.describe()
+# item3.describe()
 
+# # question 4
+# class Costomer:
+#     def __init__(self, name, balance):
+#         self.name = name
+#         self.balance = balance
+
+#     def can_afford (self, price):
+#         if price > self.balance:
+#             return False
+#         return True
+
+# costomer1 = Costomer("Bob", 10.0)
+# print(costomer1.can_afford(8.0))
+# print(costomer1.can_afford(12.0))
+
+# # question 5
+# class Menuitem:
+#     def __init__(self, name, price, in_stock):
+#         self.name = name
+#         self.price = price
+#         self.in_stock = in_stock
+    
+#     def sell(self):
+#         self.in_stock = False
+    
+#     def restock(self):
+#         self.in_stock = True
+    
+#     def status (self):
+#         if self.in_stock:
+#             print(f" {self.name} is in stock ")
+#         else:
+#             print (f"{self.name} isn't in stock")
+
+# item1 = Menuitem ("Muffin", 2.5, True)
+# item1.status()
+# item1.sell()
+# item1.status()
+# item1.restock()
+# item1.status()
+
+# # question 6
+# class CoffeeShop:
+#     def __init__(self, name, city, capacity:int):
+#         self.name= name
+#         self.city = city
+#         self.capacity = capacity
+
+#     def open_shop (self):
+#         print (f" {self.name} is now open in {self.city}! Capacity: {self.capacity}")
+
+#     def close_shop (self):
+#         print (f"{self.name} is now closed. See you tomorrow!")
+
+# shop1 = CoffeeShop("Brew House", "Tel Aviv", 40)
+# shop1.open_shop()
+# shop1.close_shop()
+
+
+# # question 7 
+# class Menuitem:
+#     def __init__(self, name, price):
+#             self.name = name
+#             self.price = price
+#             self.order_count = 0
+
+#     def order(self):
+#         self.order_count += 1
+#         print (f"{self.name} ordered. Total orders: {self.order_count}")
+
+# item1 = Menuitem("Cappuccino", 4.0) 
+# item1.order()
+# item1.order()
+# item1.order()
         
 
+# question 8
+class Order:
+    def __init__(self, costomer_name, items: list):
+        self.costomer_name = costomer_name
+        self.items = items
+    
+    def item_count (self):
+        return len(self.items)
+    
+    def print_order(self):
+        print (f"order for: {self.costomer_name}")
+        print (f"Items: {self.item_count()}")
+        for item in self.item:
+            print (item)
 
-class Teacher:
-    def __init__(self, name, age, yoe):
-        self.name = name
-        self.age = age
-        self.yoe = yoe
 
-    def print_details(self):
-        print (f"Name: {self.name} | Age: {self.age} | Years of Experience: {self.yoe}")
+order1 = Order("Dana", ["Latte", "Croissant", "OJ"])
+order1.print_order()
 
 
-class Student:
-    def __init__(self, name, age, loc):
-        self.name = name
-        self.age = age
-        self.loc = loc
+# # qustion 9
+# class Barista:
+#     def __init__(self,name, speciality):
 
-    def print_details(self):
-        print (f"Name: {self.name} | Age: {self.age} | List of Classes: {self.loc}")
+#         pass
 
-    def say_name (self):
-        print (self.name)
+    
