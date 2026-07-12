@@ -2,9 +2,77 @@
 # question 1
 class Menuitem:
     def __init__(self,name,price,category):
-        
-        pass
+        self.name = name
+        self.price = price
+        self.category = category
 
+    def is_drink (self):
+        if "drink" in self.category:
+            return True
+    
+    def is_cheap (self, limit):
+        if self.price <limit:
+            return True
+        
+# question 2
+class Customer:
+    def __init__(self, name, balance):
+        self.name = name
+        self.balance = balance
+        self.points = 0
+    
+    def purchase (self,item_name,price):
+        if price <= self.balance:
+            balance -= price
+            self.points += 10
+        else:
+            print (f"not enough balance for {self.name}")
+    
+    def redeem (self):
+        if self.points >= 50:
+            self.balance += 5
+            self.points = 0
+    def status (self):
+        print (f"Name: {self.name} | Balance: {self.balance}$ | Points {self.points}")
+
+# question 3
+class Order:
+    def __init__  (self, customer_name, items: list):
+        self.customer_name = customer_name
+        self.items = items
+
+    def total_prep_time (self):
+        sum = 0
+        for item in self.items:
+            sum += item [1]
+        return sum
+    
+    def ready_by(self, minutes):
+        if self.total_prep_time() <= minutes:
+            return True
+        
+    def print_order(self):
+        for item in self.items:
+            print (f"item name: {item[0]} | prep time: {item[1]}")
+    
+    def slowest_item (self):
+        max_item, max_prep_time = self.items[0]
+        for item in range (1, len(self.items)-1):
+            if item [1] > max_prep_time:
+                max_prep_time = item[1]
+                max_item = item[0]
+
+        return max_item
+    
+# quesion 4
+class CoffeShop:
+    def __init__(self, name):
+        self.name = name
+        self.revenue = 0.0
+    def sell (self,item_name,price):
+        self.revenue += price
+        print"confirmed, you solled a {item_name}")
+        pass
 
 
 # question 8
