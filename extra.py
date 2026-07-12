@@ -1,7 +1,10 @@
 
+# question 1
+class Menuitem:
+    def __init__(self,name,price,category):
+        
+        pass
 
-
-# question 7
 
 
 # question 8
