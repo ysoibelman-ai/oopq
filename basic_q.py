@@ -131,7 +131,7 @@ class Order:
     def print_order(self):
         print (f"order for: {self.costomer_name}")
         print (f"Items: {self.item_count()}")
-        for item in self.item:
+        for item in self.items:
             print (item)
 
 
@@ -139,10 +139,39 @@ order1 = Order("Dana", ["Latte", "Croissant", "OJ"])
 order1.print_order()
 
 
-# # qustion 9
-# class Barista:
-#     def __init__(self,name, speciality):
+# qustion 9
+class Create_Barista:
+    
+    def __init__(self,name, speciality):
+        self.name = name
+        self.speciality = speciality
+        self.dinks_made = 0
+    
+    def make_drinks (self, drink_name):
+        print (f"{self.name} made a {drink_name}")
+        self.dinks_made += 1
+    
+    def is_specialty(self, drink_name):
+        if drink_name == self.speciality:
+            return True
+    
+    def shift_summary(self):
+        print (f"{self.name} made {self.dinks_made} drinks today")
 
-#         pass
+barista1 = Create_Barista("Yossi", "Espresso")
+barista1.make_drinks ("coca cola")
+barista1.make_drinks ("pepsi")
+barista1.make_drinks ("wine")
+barista1.make_drinks ("lemon juice")
+print (barista1.is_specialty("Espresso"))
+barista1.shift_summary()
+
+
+    
+
+
+
+    
+
 
     
