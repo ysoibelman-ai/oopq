@@ -58,9 +58,9 @@ class Order:
     def slowest_item (self):
         max_item, max_prep_time = self.items[0]
         for item in range (1, len(self.items)-1):
-            if item [1] > max_prep_time:
-                max_prep_time = item[1]
-                max_item = item[0]
+            if self.items[item] [1] > max_prep_time:
+                max_prep_time = self.items[item][1]
+                max_item =  self.items[item][0]
 
         return max_item
     
